@@ -1,0 +1,19 @@
+.App{
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+.body, .html{
+  overflow: hidden;
+}
+
+:root{
+  --primary: #55717e;
+  --dark: #343A40;
+  --gray: #756388;
+  --light: #ffffff;
+  --danger: #A20400;
+}

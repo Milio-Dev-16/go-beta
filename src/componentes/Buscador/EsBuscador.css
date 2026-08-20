@@ -1,0 +1,312 @@
+.card-footer{
+  height: 45px;
+}
+
+
+.conTarjetas{
+  min-width: 90vw;
+  max-width: 93vw;
+  margin: 5px;
+  align-items: center;
+  grid-row-gap: 25px;
+}
+
+.titulo-NY{
+  margin: auto;
+  font-size: 45px;
+  width: 13%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+
+.titulo{
+  margin-top: 12px;
+  font-size: x-large;
+  width: 7%;
+  height: 6%;
+  margin-bottom: 8px;
+}
+
+
+.container-aligment{
+  display: table-cell;
+  vertical-align: middle;
+  width: 97vw;
+  height: 91.7vh;
+}
+
+.container-aligment-NY{
+  margin-top: 10px;
+  text-align: center;
+  height: flex;
+}
+
+
+.containerInput{
+  margin-top: 0px;
+  position: static;
+  display:flex;
+  justify-content: center;
+}
+
+.sub-containerInput{
+  display: flex;
+  border: 1px solid  #C1BDBD;
+  border-radius: 3px;
+}
+
+
+.clear{
+  width: 40px;
+  background: none;
+  border: none;
+  box-shadow: none; 
+}
+.clear:focus{
+  outline: none;
+}
+
+.bi-x-lg{
+  margin: 0 auto;
+}
+
+.bi-search {
+  margin-left: 8px;
+  margin-top: 12px;
+}
+
+.prinConDropdown{
+  height: 352px;
+}
+
+.contenedorDropdown{
+  display:flex;
+  justify-content: center;
+  margin-left: -52px;
+}
+
+.form-control{
+  align-items: center;
+  width: 523px;
+}
+
+.dropdown-Bus {
+  background-color: white;
+  display: flex;
+  width: 588px;
+  height: 0px;
+  max-height: 75px;
+  flex-direction: column;
+  border-radius: 6px;
+  border: none;
+  align-items: left;
+  overflow: auto; 
+}
+
+.cantResultados{
+  margin-top: 5px;
+  color: #495057;
+  margin-left: 50px;
+  justify-content: left;
+  height: 35px;
+  font: bold;
+}
+
+.cantResultados-NY{
+  visibility: hidden;
+}
+
+.dropdown-NY{
+  background-color: #fff;
+  border: 1px solid #c1bdbd;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  height: flex;
+  margin-left: -23px;
+  max-height: flex;
+  overflow: auto;
+  width: 590px;
+}
+
+.dropdown:empty {
+  border: none;
+}
+  
+
+input {
+  width: 220px;
+}
+  
+.search-inner {
+  display: flex;
+}
+
+.card-img-top{
+  margin-right: 13px;
+  margin-left: 13px;
+  margin-top: 25px;
+  width:  auto;
+  height: 230px;
+  align-content: center;
+  box-shadow: 0 0 10px #C1BDBD;
+  image-rendering: crisp-edges;
+  object-fit: fill;
+  cursor: pointer;
+}
+
+.card-title{
+  width: 70%;
+  margin:auto;
+  height: 22px;
+  text-align: center;
+}
+
+.card-title-h{
+  font-size: 1.1rem;
+}
+
+.card-body{
+  margin-top: 0 ;
+  height: 160px;
+}
+
+.card{
+  border: 1px solid #DFDEDD;
+  width: auto;
+}
+
+.card-footer{
+  display: flex;
+}
+
+.card-head{
+  display: flex;
+}
+
+.card-type{
+  width: 15%;
+}
+
+.card-img-type{
+  margin-top: 7px;
+  margin-left: 15px;
+  width: 35PX;
+  height: 35PX;
+  border-radius: 50% 50%;
+}
+
+.card-img-type-o{
+  margin-top: 10px;
+  margin-left: 15px;
+  width: 30PX;
+  height: 30PX;
+}
+
+.card-btn-visit{
+  width: 15%;
+}
+
+.card-views{
+  display: flex;
+}
+
+.bi-eye-fill{
+  margin-top: 5px;
+}
+
+.txt-visitas{
+  font-weight: bold;
+  color: #767676;
+}
+
+.txt-area{
+  width: 90%;
+  text-align: right;
+  color: #495057
+}
+
+.txt-buscador{
+  margin-left: 15px;
+}
+
+.flecha{
+  height: 35px ;
+  width: 35px;
+}
+
+.bi-box-arrow-right{
+  margin: 3px;
+}
+
+.btn, .btn:hover, .btn::selection {
+  background-color: var(--danger);
+  border-color: var(--danger); 
+}
+
+.dropdown-row{
+  margin-top: 10px;
+  background: white;
+  cursor: pointer;
+  align-items: center;
+  display: flex;
+  height: 35px;
+  list-style: none;
+  text-align: left;
+}
+ .row{
+  height: flex;
+ }
+
+.dropdown-row-s{
+  background:#efefefc9;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  height: 35px;
+  list-style: none;
+  text-align: left;
+}
+
+.contenidoBus{
+  height: flex;
+}
+
+.busc{
+  margin-top: -5px;
+  height: flex;
+}
+
+
+.contenedor-listar{
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.contenedor-listar-ny{
+  visibility: hidden;
+  height: 0px;
+}
+
+.bt-listarT {
+  color: rgba(0, 0, 0, 0.726);
+  background-color: #3031341f;
+  border-radius: 6px;
+  border-style: none;
+  height: 40px;
+  width: 120px;
+  box-shadow: none;
+}
+
+.bt-listarT:focus {
+  outline: none;  
+}
+
+.btn:focus, .btn:active{
+  outline: none;
+  background-color: none;
+  box-shadow: none;
+}

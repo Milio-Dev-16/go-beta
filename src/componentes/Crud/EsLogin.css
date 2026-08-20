@@ -1,0 +1,226 @@
+.btnlogin {
+    color: var(--dark);  
+}
+
+.btnlogin:hover{
+    color: var(--danger);
+}
+
+.btn {
+    color: var(--light);
+    margin-left: 50px;
+}
+
+.btnImg{
+    border: none;
+    color: none;
+    outline: none;
+}
+
+.btnt {
+    color: var(--light);
+    background-color: var(--danger);
+    border-color: var(--danger);
+    border-radius: 6px;
+    border-style: none;
+    height: 35px;
+}
+
+.btn-login{
+    margin: auto;
+}
+
+.buscar {
+    width: 500px;
+    border-radius: 6px;
+    align-items: center;
+    display: flex;
+    text-align: left;
+    border: 1px solid #C1BDBD;
+    outline: none;
+}
+
+.containerPrincipal{
+    margin-top: -23px;
+    width: flex;
+    height: flex;
+    background-image: url(http://100.123.40.172/go/Fondo.jpg);
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.containerLogin{
+    margin-top: 500px;
+    text-align: center;
+    width: 500px;
+    height: 400px;
+    margin: auto;
+    background-color: #c1bdbd77 ;
+    border-radius: 20px;
+}
+
+.form-group{   
+    padding: 4%;
+    margin-top: 30px;
+}
+
+.img-login {
+    width: 25%;
+    height: 35%;
+}
+
+.filtro-con {
+    justify-content: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: flex;
+}
+   
+.cerrar{
+   width: 40px;
+   height: 40px;
+   right: 10px;
+   position: absolute;
+   border: none;
+   background: none;
+   outline: none;
+}
+
+.modalimg {
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+.modal-content {
+   background-color: white;
+   padding: 20px;
+   border-radius: 5px;
+   max-width: 40%;
+   max-height: 90%;
+   overflow: auto;
+}
+
+.Contitulo{
+  display: flex;
+  flex-direction: row;
+}
+
+.titulo-adm {
+    margin-left: 430px;
+}
+
+.dropdown{
+   margin-left: 290px;
+}
+
+.bodytable, .table-dark{
+    font-size: 0.85rem;
+}
+
+.card-user, .card-pas{
+    display: flex;
+    border: 1px solid var(--dark);
+    border-radius: 5px;
+    width: 320px;
+    margin: auto;
+}
+
+.icono{
+    background-color: var(--dark);
+    width: 38px;
+    height: 38px;
+}
+
+.icono-pass, .icono-user{
+    margin-top: 7px;
+}
+
+.h-modal{
+    display: flex;
+}
+
+.card-img-type{
+    margin-top: 7px;
+    margin-left: 15px;
+    width: 35PX;
+    height: 35PX;
+    border-radius: 50% 50%;
+}
+  
+.card-img-type-o{
+    margin-top: 10px;
+    margin-left: 15px;
+    width: 30PX;
+    height: 30PX;
+}
+
+.imagen{
+    box-shadow: 0 0 10px #C1BDBD;
+}
+
+.LGerencia{
+    border-top: 1px solid #C1BDBD;
+    height: 15px;
+    text-Align: left;
+    margin-Top: 15px;
+  }
+
+.Ldescripcion {
+    border-top: 1px solid #C1BDBD;
+    height: 95px;
+    text-Align: left;
+    border-bottom: 1px solid #C1BDBD;
+}
+
+.conten-footer{
+    margin-right: 25px;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+}
+.txt-area-modal{
+    text-align: left;
+    width: 50%;
+    margin-top: 7.5px; 
+}
+.btn-flecha{
+    margin-left:60%;
+    width: 10px;
+    height: 10px; 
+    outline: none;
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+.containerSecuandario{
+    width: 100vw;
+    height: 100vh;
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.visitas{
+    display: flex;
+    margin-left: 230px;
+    margin-top: 10px;
+}
+
+.bi-eye-fill{
+    margin-top: 8px;
+}
+  
+.txt-visitas{
+    font-weight: bold;
+    color: #767676;
+}

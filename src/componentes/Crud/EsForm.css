@@ -1,0 +1,100 @@
+.contenedor-form {
+    width: 35vw;
+    margin-top: 3rem;
+}
+
+.contenedor-Form-Edit{
+    margin-left: 13px;
+}
+
+.contenedor-form-create{
+    margin-left: 13px;
+}
+
+.contenedor-form-res{
+    margin-left: 13px;
+}
+
+.titulos{
+    margin-top: 1.5rem;
+    text-align: left;
+}
+
+.form-control-lg{
+    width: 460px;
+    font-size: 0.95rem;
+}
+
+.form-control-sind{
+    box-shadow: 0 0 5px red;
+}
+
+.form-control-lg-sind{
+    box-shadow: 0 0 5px red;
+}
+
+.imagen {
+    height: 250px;
+    width: 250px;
+}
+
+.modal, .modaloading {
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+.modal-content{
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 40%;
+    max-height: 90%;
+    overflow: auto;
+}
+
+
+    
+.cerrar{
+    width: 35px;
+    right: 10px;
+    position: absolute;
+}
+
+.spinner-border{
+    display: inline-block;
+    width: 5rem;
+    height: 5rem;
+    vertical-align: text-bottom;
+    border: 0.12em solid currentColor;
+    border-right-color: transparent;
+    border-left-color: #A20400;
+    border-bottom-color: #A20400;
+    border-top-color: #A20400;
+    border-radius: 50%;
+    -webkit-animation: spinner-border .75s linear infinite;
+    animation: spinner-border .75s linear infinite;
+    
+}
+
+.btnres{
+    border: none;
+    background: none;
+    margin-top: 5px;
+   
+}
+
+.btnres:hover{
+    text-decoration: underline;
+    color: rgb(0, 21, 255);
+}
+
+
